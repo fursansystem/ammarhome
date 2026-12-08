@@ -345,23 +345,13 @@
       "status": "published",
       "title": "مشروع بريدة فيو",
       "cardSubtitle": "بريدة — تطوير عقاري سكني، 126 وحدة سكنية",
-      "coverImage": "assets/img/buraydah-view-1.jpg",
+      "coverImage": "assets/img/projects/buraydah-view/photo-dbaf1d.jpg",
       "coverAlt": "مشروع بريدة فيو",
       "seoDescription": "مشروع بريدة فيو - مشروع تطوير عقاري سكني ضمن مشروع الإسكان بمدينة بريدة، يضم 126 وحدة سكنية بتطوير شركة فرسان النماء المحدودة",
       "updatedAt": "2026-12-08",
       "changefreq": "monthly",
       "priority": "0.9",
       "mainGallery": [
-        {
-          "src": "assets/img/buraydah-view-1.jpg",
-          "thumb": "assets/img/buraydah-view-1.jpg",
-          "alt": "واجهة مشروع بريدة فيو — إظهار نهاري"
-        },
-        {
-          "src": "assets/img/buraydah-view-2.jpg",
-          "thumb": "assets/img/buraydah-view-2.jpg",
-          "alt": "واجهة مشروع بريدة فيو — إظهار مسائي"
-        },
         {
           "src": "assets/img/projects/buraydah-view/photo-dbaf1d.jpg",
           "thumb": "assets/img/projects/buraydah-view/photo-dbaf1d-thumb.jpg",
