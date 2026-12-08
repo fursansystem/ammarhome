@@ -11,7 +11,7 @@
     <meta property="og:title" content="مشروع الفرسان جولد | عمار هوم" />
     <meta property="og:description" content="تنفيذ مشروع الفرسان جولد بالرياض - ديكورات وتشطيبات فاخرة" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop" />
+    <meta property="og:image" content="https://ammarhome.sa/assets/img/24.jpg" />
     <link rel="icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" />
 
@@ -22,26 +22,10 @@
     <link rel="stylesheet" href="../assets/css/tailwind.css?v=4" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
     <style>
-      .prose {
-        max-width: 100%;
-      }
-      .prose :where(p):not(:where([class~="not-prose"] *)) {
-        margin-top: 1.25em;
-        margin-bottom: 1.25em;
-      }
-      .prose :where(img):not(:where([class~="not-prose"] *)) {
-        margin-top: 2em;
-        margin-bottom: 2em;
-        border-radius: 0.5rem;
-        width: 100%;
-        height: auto;
-      }
-      
-      /* Swiper Custom Styles */
       .swiper {
         width: 100%;
       }
-      
+
       .swiper-slide {
         text-align: center;
         background: #fff;
@@ -49,39 +33,31 @@
         justify-content: center;
         align-items: center;
       }
-      
+
       .swiper-slide img {
         display: block;
         width: 100%;
         height: 100%;
         object-fit: cover;
+        margin: 0;
       }
-      
+
       .swiper-button-next:after,
       .swiper-button-prev:after {
         color: #fff;
         text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
         font-size: 1.5rem;
       }
-      
+
       .swiper-pagination-bullet {
         background: #fff;
         opacity: 0.5;
       }
+
       .swiper-pagination-bullet-active {
         opacity: 1;
       }
-      
-      /* Project Image Styles */
-      .project-image {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-        border-radius: 0.5rem;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      }
 
-      /* المصغّرة المطابقة للصورة المعروضة حالياً */
       .thumbnail-slider .swiper-slide,
       .additional-thumbnail-slider .swiper-slide {
         opacity: 0.55;
@@ -99,8 +75,8 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16">
           <a href="../index.html" class="flex items-center gap-3">
-            <img src="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" 
-                 alt="شعار عمار هوم" 
+            <img src="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png"
+                 alt="شعار عمار هوم"
                  class="h-12 w-12 object-contain"
                  onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'inline-flex h-12 w-12 items-center justify-center rounded-md bg-brand-600 text-white text-xl',textContent:'ع'}))" />
             <span class="text-xl font-bold text-gray-900">عمار هوم</span>
@@ -109,7 +85,7 @@
             <a href="../index.html#about" class="hover:text-brand-700">من نحن</a>
             <a href="../index.html#services" class="hover:text-brand-700">خدماتنا</a>
             <a href="../index.html#projects" class="hover:text-brand-700">أعمالنا</a>
-            <a href="../index.html#testimonials" class="hover:text-brand-700">آراء العملاء</a>
+            <a href="../index.html#testimonials" class="hover:text-brand-700">شركاء الاعمار</a>
             <a href="../index.html#contact" class="hover:text-brand-700">تواصل معنا</a>
             <a href="../index.html#contact" class="inline-flex items-center justify-center rounded-md bg-brand-600 px-4 py-2 text-white hover:bg-brand-700 transition">اطلب عرض سعر</a>
           </nav>
@@ -125,7 +101,7 @@
           <a href="../index.html#about" class="block py-2">من نحن</a>
           <a href="../index.html#services" class="block py-2">خدماتنا</a>
           <a href="../index.html#projects" class="block py-2">أعمالنا</a>
-          <a href="../index.html#testimonials" class="block py-2">آراء العملاء</a>
+          <a href="../index.html#testimonials" class="block py-2">شركاء الاعمار</a>
           <a href="../index.html#contact" class="block py-2">تواصل معنا</a>
           <a href="../index.html#contact" class="block py-2 text-center rounded-md bg-brand-600 text-white">اطلب عرض سعر</a>
         </div>
@@ -136,78 +112,112 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto text-right" dir="rtl">
           <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6 text-center">مشروع الفرسان جولد</h1>
-          
-          <!-- Main Slider -->
-          <div class="swiper main-slider mb-8 rounded-xl overflow-hidden">
+
+          <div class="swiper main-slider mb-2 rounded-xl overflow-hidden">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <img src="../assets/img/17.jpg" alt="صورة 17 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img src="../assets/img/17.jpg" alt="صورة 17 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/18.jpg" alt="صورة 18 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/18.jpg" alt="صورة 18 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/19.jpg" alt="صورة 19 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/19.jpg" alt="صورة 19 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/20.jpg" alt="صورة 20 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/20.jpg" alt="صورة 20 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/21.jpg" alt="صورة 21 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/21.jpg" alt="صورة 21 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/22.jpg" alt="صورة 22 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/22.jpg" alt="صورة 22 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/23.jpg" alt="صورة 23 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/23.jpg" alt="صورة 23 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/24.jpg" alt="صورة 24 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/24.jpg" alt="صورة 24 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
               <div class="swiper-slide">
-                <img loading="lazy" src="../assets/img/25.jpg" alt="صورة 25 لمشروع الفرسان جولد" class="w-full h-[500px] object-cover" />
+                <div class="w-full aspect-video overflow-hidden">
+                  <img loading="lazy" src="../assets/img/25.jpg" alt="صورة 25 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
             </div>
             <div class="swiper-button-next"></div>
             <div class="swiper-button-prev"></div>
             <div class="swiper-pagination"></div>
           </div>
-          
-          <!-- Thumbnail Slider -->
-          <div class="swiper thumbnail-slider mt-2">
+
+          <div class="swiper thumbnail-slider mt-2 mb-8">
             <div class="swiper-wrapper">
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/17.jpg" alt="معاينة صورة 17" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/17.jpg" alt="معاينة صورة 17 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/18.jpg" alt="معاينة صورة 18" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/18.jpg" alt="معاينة صورة 18 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/19.jpg" alt="معاينة صورة 19" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/19.jpg" alt="معاينة صورة 19 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/20.jpg" alt="معاينة صورة 20" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/20.jpg" alt="معاينة صورة 20 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/21.jpg" alt="معاينة صورة 21" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/21.jpg" alt="معاينة صورة 21 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/22.jpg" alt="معاينة صورة 22" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/22.jpg" alt="معاينة صورة 22 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/23.jpg" alt="معاينة صورة 23" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/23.jpg" alt="معاينة صورة 23 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/24.jpg" alt="معاينة صورة 24" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/24.jpg" alt="معاينة صورة 24 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/25.jpg" alt="معاينة صورة 25" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/25.jpg" alt="معاينة صورة 25 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
+                </div>
               </div>
             </div>
           </div>
-          
+
           <div class="bg-gray-50 p-6 rounded-xl mb-8">
-            <h3 class="mt-0">تفاصيل المشروع</h3>
+            <h3 class="mt-0 text-xl font-bold mb-4">تفاصيل المشروع</h3>
             <div class="grid md:grid-cols-2 gap-6">
               <div>
                 <h4 class="text-sm font-semibold text-gray-500 mb-2">العميل</h4>
@@ -251,150 +261,146 @@
               </div>
             </div>
           </div>
-          
-          <h2>نظرة عامة</h2>
-          <p>يتميز مشروع الفرسان جولد بموقعه المتميز في حي بدر بالرياض، حيث يضم 532 وحدة سكنية متنوعة المساحات والتصاميم. تم بيع المشروع بالكامل على الخارطة، وقد اكتمل تنفيذه وتم تسليمه في سبتمبر 2026.</p>
-          
-          <h2>مميزات المشروع</h2>
-          <ul>
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">نظرة عامة</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">يتميز مشروع الفرسان جولد بموقعه المتميز في حي بدر بالرياض، حيث يضم 532 وحدة سكنية متنوعة المساحات والتصاميم. تم بيع المشروع بالكامل على الخارطة، وقد اكتمل تنفيذه وتم تسليمه في سبتمبر 2026.</p>
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">مميزات المشروع</h2>
+          <ul class="list-disc pr-6 space-y-2 text-gray-700">
             <li>موقع استراتيجي مأهول بالسكان</li>
             <li>قرب المشروع من كافة الخدمات والمرافق</li>
             <li>تصاميم معمارية مميزة وعصرية</li>
             <li>أسعار تنافسية تناسب مختلف الفئات</li>
             <li>وحدات سكنية متنوعة المساحات والتصاميم</li>
           </ul>
-          
-          <h2>تفاصيل إضافية</h2>
-          <p>يتميز المشروع بموقعه المتميز في حي بدر بالرياض، حيث يقع في منطقة حيوية ومكتملة الخدمات، مما يجعله خيارًا مثاليًا للراغبين في السكن في موقع مميز. تميز المشروع ببيعه الكامل على الخارطة دليل على ثقة العملاء في جودة المشروع وموقعه المتميز.</p>
-          
-          <!-- Additional Slider for Images 26-31 -->
-          <div class="mt-12">
-            <h3 class="text-2xl font-bold mb-6">أحدث الصور والفيديوهات</h3>
-            <div class="swiper additional-slider rounded-xl overflow-hidden mb-4">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <div class="video-facade swiper-no-swiping group relative aspect-video w-full overflow-hidden bg-gray-900 cursor-pointer" data-video-id="uuraiFWqE30">
-                    <img src="https://img.youtube.com/vi/uuraiFWqE30/maxresdefault.jpg" alt="فيديو مشروع الفرسان جولد" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
-                    <button type="button" class="absolute inset-0 flex items-center justify-center bg-black/30 transition group-hover:bg-black/45" aria-label="تشغيل فيديو المشروع">
-                      <span class="flex h-20 w-20 items-center justify-center rounded-full bg-brand-600/90 shadow-lg transition group-hover:scale-110 group-hover:bg-brand-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-9 w-9 text-white" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.1-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14z" />
-                        </svg>
-                      </span>
-                    </button>
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/gold-aerial-1.jpg" alt="تصوير جوي لمشروع الفرسان جولد — منظور عام للموقع" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/gold-aerial-2.jpg" alt="تصوير جوي لمشروع الفرسان جولد — صفوف الوحدات السكنية" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/gold-aerial-3.jpg" alt="تصوير جوي لمشروع الفرسان جولد — سير الأعمال الإنشائية" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/gold-aerial-4.jpg" alt="تصوير جوي لمشروع الفرسان جولد — يوليو 2026" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/gold-aerial-5.jpg" alt="تصوير جوي لمشروع الفرسان جولد — يونيو 2026" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/27.jpg" alt="صورة 27 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/29.jpg" alt="صورة 29 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/30.jpg" alt="صورة 30 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
-                    <img src="../assets/img/31.jpg" alt="صورة 31 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" loading="lazy" />
-                  </div>
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">تفاصيل إضافية</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">يتميز المشروع بموقعه المتميز في حي بدر بالرياض، حيث يقع في منطقة حيوية ومكتملة الخدمات، مما يجعله خيارًا مثاليًا للراغبين في السكن في موقع مميز. تميز المشروع ببيعه الكامل على الخارطة دليل على ثقة العملاء في جودة المشروع وموقعه المتميز.</p>
+
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mt-10 mb-6 text-center">أحدث الصور والفيديوهات</h2>
+          <div class="swiper additional-slider additional-slider-3 rounded-xl overflow-hidden my-4" data-media-gallery="3" data-loop="1">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="video-facade swiper-no-swiping group relative aspect-video w-full overflow-hidden bg-gray-900 cursor-pointer" data-video-id="uuraiFWqE30" data-video-title="فيديو مشروع الفرسان جولد">
+                  <img src="https://img.youtube.com/vi/uuraiFWqE30/maxresdefault.jpg" alt="فيديو مشروع الفرسان جولد" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" onerror="if(this.src.indexOf('maxresdefault')!==-1){this.src=this.src.replace('maxresdefault','hqdefault')}" />
+                  <button type="button" class="absolute inset-0 flex items-center justify-center bg-black/30 transition group-hover:bg-black/45" aria-label="تشغيل فيديو المشروع">
+                    <span class="flex h-20 w-20 items-center justify-center rounded-full bg-brand-600/90 shadow-lg transition group-hover:scale-110 group-hover:bg-brand-600">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-9 w-9 text-white" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.1-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14z" />
+                      </svg>
+                    </span>
+                  </button>
                 </div>
               </div>
-              <div class="swiper-pagination"></div>
-              <div class="swiper-button-next"></div>
-              <div class="swiper-button-prev"></div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/gold-aerial-1.jpg" alt="تصوير جوي لمشروع الفرسان جولد — منظور عام للموقع" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/gold-aerial-2.jpg" alt="تصوير جوي لمشروع الفرسان جولد — صفوف الوحدات السكنية" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/gold-aerial-3.jpg" alt="تصوير جوي لمشروع الفرسان جولد — سير الأعمال الإنشائية" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/gold-aerial-4.jpg" alt="تصوير جوي لمشروع الفرسان جولد — يوليو 2026" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/gold-aerial-5.jpg" alt="تصوير جوي لمشروع الفرسان جولد — يونيو 2026" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/27.jpg" alt="صورة 27 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/29.jpg" alt="صورة 29 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/30.jpg" alt="صورة 30 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="w-full h-auto aspect-video flex items-center justify-center bg-gray-100 overflow-hidden">
+                  <img loading="lazy" src="../assets/img/31.jpg" alt="صورة 31 لمشروع الفرسان جولد" class="w-full h-auto max-h-[70vh] object-contain" />
+                </div>
+              </div>
             </div>
-            
-            <!-- Thumbnail Slider -->
-            <div class="swiper additional-thumbnail-slider mt-2">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="w-full aspect-video rounded bg-gray-900 flex flex-col items-center justify-center gap-1 text-white">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M8 5v14l11-7z" />
-                    </svg>
-                    <span class="text-[10px] leading-none">فيديو المشروع</span>
-                  </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <div class="swiper additional-thumbnail-slider additional-thumbnail-slider-3 mt-2 mb-8">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="w-full aspect-video rounded bg-gray-900 flex flex-col items-center justify-center gap-1 text-white">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                  <span class="text-[10px] leading-none">فيديو المشروع</span>
                 </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/gold-aerial-1-thumb.jpg" alt="معاينة تصوير جوي — منظور عام للموقع" class="w-full h-full object-cover" />
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/gold-aerial-1-thumb.jpg" alt="معاينة تصوير جوي لمشروع الفرسان جولد — منظور عام للموقع" class="w-full h-full object-cover" />
                 </div>
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/gold-aerial-2-thumb.jpg" alt="معاينة تصوير جوي لمشروع الفرسان جولد — صفوف الوحدات السكنية" class="w-full h-full object-cover" />
                 </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/gold-aerial-2-thumb.jpg" alt="معاينة تصوير جوي — صفوف الوحدات السكنية" class="w-full h-full object-cover" />
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/gold-aerial-3-thumb.jpg" alt="معاينة تصوير جوي لمشروع الفرسان جولد — سير الأعمال الإنشائية" class="w-full h-full object-cover" />
                 </div>
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/gold-aerial-4-thumb.jpg" alt="معاينة تصوير جوي لمشروع الفرسان جولد — يوليو 2026" class="w-full h-full object-cover" />
                 </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/gold-aerial-3-thumb.jpg" alt="معاينة تصوير جوي — سير الأعمال الإنشائية" class="w-full h-full object-cover" />
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/gold-aerial-5-thumb.jpg" alt="معاينة تصوير جوي لمشروع الفرسان جولد — يونيو 2026" class="w-full h-full object-cover" />
                 </div>
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/27.jpg" alt="معاينة صورة 27 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
                 </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/gold-aerial-4-thumb.jpg" alt="معاينة تصوير جوي — يوليو 2026" class="w-full h-full object-cover" />
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/29.jpg" alt="معاينة صورة 29 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
                 </div>
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/30.jpg" alt="معاينة صورة 30 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
                 </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/gold-aerial-5-thumb.jpg" alt="معاينة تصوير جوي — يونيو 2026" class="w-full h-full object-cover" />
-                </div>
-                </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/27.jpg" alt="معاينة صورة 27" class="w-full h-full object-cover" />
-                </div>
-                </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/29.jpg" alt="معاينة صورة 29" class="w-full h-full object-cover" />
-                </div>
-                </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/30.jpg" alt="معاينة صورة 30" class="w-full h-full object-cover" />
-                </div>
-                </div>
-                <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                  <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/31.jpg" alt="معاينة صورة 31" class="w-full h-full object-cover" />
-                </div>
+              </div>
+              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/31.jpg" alt="معاينة صورة 31 لمشروع الفرسان جولد" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>
           </div>
-          
+
           <div class="mt-12 text-center">
             <a href="../index.html#contact" class="inline-flex items-center justify-center rounded-md bg-brand-600 px-6 py-3 text-white hover:bg-brand-700 transition">اطلب مشروعاً مماثلاً</a>
           </div>
@@ -413,104 +419,109 @@
     </footer>
 
     <script>
-      // Mobile menu toggle
-      document.getElementById('mobile-menu-button').addEventListener('click', function() {
+      document.getElementById('mobile-menu-button').addEventListener('click', function () {
         document.getElementById('mobile-menu').classList.toggle('hidden');
       });
-      
-      // Initialize Swiper
-      document.addEventListener('DOMContentLoaded', function() {
-        // Thumbnail Slider
-        const thumbnailSwiper = new Swiper('.thumbnail-slider', {
-          spaceBetween: 10,
-          slidesPerView: 5,
-          freeMode: true,
-          watchSlidesProgress: true,
-          centerInsufficientSlides: true,
-          breakpoints: {
-            320: {
-              slidesPerView: 3,
-            },
-            640: {
-              slidesPerView: 4,
-            },
-            1024: {
-              slidesPerView: 5,
-            },
-          },
-        });
-        
 
-        // Main Slider
-        const mainSwiper = new Swiper('.main-slider', {
-          spaceBetween: 10,
-          navigation: {
-            nextEl: '.swiper-button-next',
-            prevEl: '.swiper-button-prev',
-          },
-          pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-          },
-          loop: true,
-          autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-          },
-          thumbs: { swiper: thumbnailSwiper },
-        });
-        
-      });
-      
-      // Initialize additional thumbnail slider
-      const additionalThumbnailSwiper = new Swiper('.additional-thumbnail-slider', {
-        spaceBetween: 10,
-        slidesPerView: 5,
-        freeMode: true,
-        watchSlidesProgress: true,
-        centerInsufficientSlides: true,
-        breakpoints: {
-          320: {
-            slidesPerView: 3,
-          },
-          640: {
-            slidesPerView: 4,
-          },
-          1024: {
+      document.getElementById('y').textContent = new Date().getFullYear();
+
+      document.addEventListener('DOMContentLoaded', function () {
+        var mainSliderEl = document.querySelector('.main-slider');
+        if (mainSliderEl && 9 > 1) {
+          var thumbnailSwiper = new Swiper('.thumbnail-slider', {
+            spaceBetween: 10,
             slidesPerView: 5,
-          },
-        },
-      });
-      
+            freeMode: true,
+            watchSlidesProgress: true,
+            breakpoints: {
+              320: { slidesPerView: 3 },
+              640: { slidesPerView: 4 },
+              1024: { slidesPerView: 5 }
+            }
+          });
 
-      // Initialize additional slider
-      const additionalSwiper = new Swiper('.additional-slider', {
-        loop: true,
-        spaceBetween: 10,
-        navigation: {
-          nextEl: '.additional-slider .swiper-button-next',
-          prevEl: '.additional-slider .swiper-button-prev',
-        },
-        pagination: {
-          el: '.additional-slider .swiper-pagination',
-          clickable: true,
-        },
-        thumbs: { swiper: additionalThumbnailSwiper },
+          new Swiper('.main-slider', {
+            spaceBetween: 10,
+            navigation: {
+              nextEl: '.main-slider .swiper-button-next',
+              prevEl: '.main-slider .swiper-button-prev'
+            },
+            pagination: {
+              el: '.main-slider .swiper-pagination',
+              clickable: true
+            },
+            loop: true,
+            autoplay: {
+              delay: 5000,
+              disableOnInteraction: false
+            },
+            thumbs: { swiper: thumbnailSwiper }
+          });
+        }
+
+        document.querySelectorAll('[data-media-gallery]').forEach(function (galleryEl) {
+          var idx = galleryEl.getAttribute('data-media-gallery');
+          var hasLoop = galleryEl.getAttribute('data-loop') === '1';
+          var thumbSelector = '.additional-thumbnail-slider-' + idx;
+          var sliderSelector = '.additional-slider-' + idx;
+          var thumbEl = document.querySelector(thumbSelector);
+          var thumbInstance = null;
+
+          if (thumbEl) {
+            thumbInstance = new Swiper(thumbSelector, {
+              spaceBetween: 10,
+              slidesPerView: 5,
+              freeMode: true,
+              watchSlidesProgress: true,
+              centerInsufficientSlides: true,
+              breakpoints: {
+                320: { slidesPerView: 3 },
+                640: { slidesPerView: 4 },
+                1024: { slidesPerView: 5 }
+              }
+            });
+          }
+
+          var galleryConfig = {
+            loop: hasLoop,
+            spaceBetween: 10
+          };
+          if (hasLoop) {
+            galleryConfig.navigation = {
+              nextEl: sliderSelector + ' .swiper-button-next',
+              prevEl: sliderSelector + ' .swiper-button-prev'
+            };
+            galleryConfig.pagination = {
+              el: sliderSelector + ' .swiper-pagination',
+              clickable: true
+            };
+          }
+          if (thumbInstance) {
+            galleryConfig.thumbs = { swiper: thumbInstance };
+          }
+
+          var swiperInstance = new Swiper(sliderSelector, galleryConfig);
+          swiperInstance.on('slideChange', function () {
+            var active = swiperInstance.slides[swiperInstance.activeIndex];
+            galleryEl.querySelectorAll('.video-facade iframe').forEach(function (frame) {
+              var facade = frame.parentElement;
+              if (facade.closest('.swiper-slide') === active || !facade.posterMarkup) return;
+              facade.innerHTML = facade.posterMarkup;
+              facade.classList.add('cursor-pointer', 'group');
+            });
+          });
+        });
       });
-      
-      
-      // Load the YouTube player only once the viewer asks for it. Delegated,
-      // because looping clones the video slide and each clone needs its own
-      // handler; clones stay plain images until one is actually clicked.
+
       document.addEventListener('click', function (event) {
-        const facade = event.target.closest('.video-facade');
+        var facade = event.target.closest('.video-facade');
         if (!facade || facade.querySelector('iframe')) return;
 
         if (!facade.posterMarkup) facade.posterMarkup = facade.innerHTML;
 
-        const iframe = document.createElement('iframe');
+        var iframe = document.createElement('iframe');
         iframe.src = 'https://www.youtube-nocookie.com/embed/' + facade.dataset.videoId + '?autoplay=1&rel=0';
-        iframe.title = 'فيديو مشروع الفرسان جولد';
+        iframe.title = facade.dataset.videoTitle || "مشروع الفرسان جولد";
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
         iframe.allowFullscreen = true;
         iframe.className = 'absolute inset-0 h-full w-full';
@@ -518,21 +529,6 @@
         facade.classList.remove('cursor-pointer', 'group');
         facade.appendChild(iframe);
       });
-
-      // Leaving the video slide drops the player, so no audio keeps running
-      // from a slide that is no longer on screen.
-      additionalSwiper.on('slideChange', function () {
-        const active = additionalSwiper.slides[additionalSwiper.activeIndex];
-        document.querySelectorAll('.video-facade iframe').forEach(function (frame) {
-          const facade = frame.parentElement;
-          if (facade.closest('.swiper-slide') === active || !facade.posterMarkup) return;
-          facade.innerHTML = facade.posterMarkup;
-          facade.classList.add('cursor-pointer', 'group');
-        });
-      });
-
-      // Set current year in footer
-      document.getElementById('y').textContent = new Date().getFullYear();
     </script>
   </body>
 </html>

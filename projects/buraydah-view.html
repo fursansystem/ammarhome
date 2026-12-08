@@ -9,9 +9,9 @@
     <meta name="theme-color" content="#355C8A" />
 
     <meta property="og:title" content="مشروع بريدة فيو | عمار هوم" />
-    <meta property="og:description" content="مشروع تطوير عقاري سكني ضمن مشروع الإسكان بمدينة بريدة، يضم 126 وحدة سكنية" />
+    <meta property="og:description" content="مشروع بريدة فيو - مشروع تطوير عقاري سكني ضمن مشروع الإسكان بمدينة بريدة، يضم 126 وحدة سكنية بتطوير شركة فرسان النماء المحدودة" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="../assets/img/buraydah-view-1.jpg" />
+    <meta property="og:image" content="https://ammarhome.sa/assets/img/buraydah-view-1.jpg" />
     <link rel="icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" />
 
@@ -22,15 +22,6 @@
     <link rel="stylesheet" href="../assets/css/tailwind.css?v=4" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
     <style>
-      .prose {
-        max-width: 100%;
-      }
-      .prose :where(p):not(:where([class~="not-prose"] *)) {
-        margin-top: 1.25em;
-        margin-bottom: 1.25em;
-      }
-
-      /* Swiper Custom Styles */
       .swiper {
         width: 100%;
       }
@@ -48,6 +39,7 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
+        margin: 0;
       }
 
       .swiper-button-next:after,
@@ -61,17 +53,19 @@
         background: #fff;
         opacity: 0.5;
       }
+
       .swiper-pagination-bullet-active {
         opacity: 1;
       }
 
-      /* المصغّرة المطابقة للصورة المعروضة حالياً */
-      .thumbnail-slider .swiper-slide {
+      .thumbnail-slider .swiper-slide,
+      .additional-thumbnail-slider .swiper-slide {
         opacity: 0.55;
         transition: opacity 0.3s;
       }
 
-      .thumbnail-slider .swiper-slide-thumb-active {
+      .thumbnail-slider .swiper-slide-thumb-active,
+      .additional-thumbnail-slider .swiper-slide-thumb-active {
         opacity: 1;
       }
     </style>
@@ -91,7 +85,7 @@
             <a href="../index.html#about" class="hover:text-brand-700">من نحن</a>
             <a href="../index.html#services" class="hover:text-brand-700">خدماتنا</a>
             <a href="../index.html#projects" class="hover:text-brand-700">أعمالنا</a>
-            <a href="../index.html#testimonials" class="hover:text-brand-700">آراء العملاء</a>
+            <a href="../index.html#testimonials" class="hover:text-brand-700">شركاء الاعمار</a>
             <a href="../index.html#contact" class="hover:text-brand-700">تواصل معنا</a>
             <a href="../index.html#contact" class="inline-flex items-center justify-center rounded-md bg-brand-600 px-4 py-2 text-white hover:bg-brand-700 transition">اطلب عرض سعر</a>
           </nav>
@@ -107,7 +101,7 @@
           <a href="../index.html#about" class="block py-2">من نحن</a>
           <a href="../index.html#services" class="block py-2">خدماتنا</a>
           <a href="../index.html#projects" class="block py-2">أعمالنا</a>
-          <a href="../index.html#testimonials" class="block py-2">آراء العملاء</a>
+          <a href="../index.html#testimonials" class="block py-2">شركاء الاعمار</a>
           <a href="../index.html#contact" class="block py-2">تواصل معنا</a>
           <a href="../index.html#contact" class="block py-2 text-center rounded-md bg-brand-600 text-white">اطلب عرض سعر</a>
         </div>
@@ -141,12 +135,12 @@
             <div class="swiper-wrapper">
               <div class="swiper-slide cursor-pointer">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/buraydah-view-1.jpg" alt="معاينة إظهار نهاري" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/buraydah-view-1.jpg" alt="معاينة واجهة مشروع بريدة فيو — إظهار نهاري" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/buraydah-view-2.jpg" alt="معاينة إظهار مسائي" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/buraydah-view-2.jpg" alt="معاينة واجهة مشروع بريدة فيو — إظهار مسائي" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>
@@ -163,7 +157,7 @@
                 <h4 class="text-sm font-semibold text-gray-500 mb-2">الموقع</h4>
                 <p class="flex items-center gap-1">
                   <span>مدينة بريدة — مخطط رقم ق/ب/7752</span>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9" target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:text-brand-700" title="عرض على الخريطة">
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9" target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:text-brand-700" title="عرض على الخريطة">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -182,11 +176,11 @@
             </div>
           </div>
 
-          <h2 class="text-2xl font-bold mb-4">نبذة عن المشروع</h2>
-          <p class="text-gray-700 leading-relaxed">مشروع تطوير عقاري سكني ضمن مشروع الإسكان بمدينة بريدة، تقوم شركة فرسان النماء المحدودة بتطويره، ويشمل تطوير أعمال البنية التحتية الداخلية والخارجية، وتطوير وبناء الوحدات السكنية وبيعها وتسليمها للمستفيدين وفق الخطط والتصاميم المعتمدة.</p>
+          <h2 class="text-2xl font-bold mt-10 mb-4">نبذة عن المشروع</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">مشروع تطوير عقاري سكني ضمن مشروع الإسكان بمدينة بريدة، تقوم شركة فرسان النماء المحدودة بتطويره، ويشمل تطوير أعمال البنية التحتية الداخلية والخارجية، وتطوير وبناء الوحدات السكنية وبيعها وتسليمها للمستفيدين وفق الخطط والتصاميم المعتمدة.</p>
 
           <h2 class="text-2xl font-bold mt-10 mb-4">موقع المشروع</h2>
-          <p class="text-gray-700 leading-relaxed">مدينة بريدة – ضمن مخطط رقم ق/ب/7752، مشروع الإسكان بمدينة بريدة.</p>
+          <p class="text-gray-700 leading-relaxed mt-4">مدينة بريدة – ضمن مخطط رقم ق/ب/7752، مشروع الإسكان بمدينة بريدة.</p>
 
           <h2 class="text-2xl font-bold mt-10 mb-4">توزيع الوحدات السكنية</h2>
           <div class="grid sm:grid-cols-3 gap-4">
@@ -205,8 +199,7 @@
           </div>
 
           <h2 class="text-2xl font-bold mt-10 mb-4">واجهات الأدوار</h2>
-          <p class="text-gray-700 leading-relaxed">واجهات معمارية بطابع عصري هادئ، بتدرجات رملية فاتحة وكتل بارزة وغائرة، مع نوافذ رأسية ممتدة وإضاءة خارجية مدمجة، وأسوار خارجية مع أحواض زراعية وموقف خاص لكل وحدة.</p>
-
+          <p class="text-gray-700 leading-relaxed mt-4">واجهات معمارية بطابع عصري هادئ، بتدرجات رملية فاتحة وكتل بارزة وغائرة، مع نوافذ رأسية ممتدة وإضاءة خارجية مدمجة، وأسوار خارجية مع أحواض زراعية وموقف خاص لكل وحدة.</p>
 
           <h2 class="text-2xl font-bold mt-10 mb-4">نطاق الأعمال</h2>
           <ul class="list-disc pr-6 space-y-2 text-gray-700">
@@ -240,46 +233,109 @@
 
       document.getElementById('y').textContent = new Date().getFullYear();
 
-      // المعرض: نفس نمط صفحتي الفرسان جولد ودايموند.
-      // سلايدر المصغّرات يُنشأ أولاً لتُمرّر نسخته إلى السلايدر الرئيسي،
-      // ووحدة thumbs هي ما يبقي الاثنين متطابقين مع loop.
       document.addEventListener('DOMContentLoaded', function () {
-        const thumbnailSwiper = new Swiper('.thumbnail-slider', {
-          spaceBetween: 10,
-          slidesPerView: 5,
-          freeMode: true,
-          watchSlidesProgress: true,
-          centerInsufficientSlides: true,
-          breakpoints: {
-            320: {
-              slidesPerView: 3,
-            },
-            640: {
-              slidesPerView: 4,
-            },
-            1024: {
-              slidesPerView: 5,
-            },
-          },
-        });
+        var mainSliderEl = document.querySelector('.main-slider');
+        if (mainSliderEl && 2 > 1) {
+          var thumbnailSwiper = new Swiper('.thumbnail-slider', {
+            spaceBetween: 10,
+            slidesPerView: 5,
+            freeMode: true,
+            watchSlidesProgress: true,
+            breakpoints: {
+              320: { slidesPerView: 3 },
+              640: { slidesPerView: 4 },
+              1024: { slidesPerView: 5 }
+            }
+          });
 
-        new Swiper('.main-slider', {
-          spaceBetween: 10,
-          navigation: {
-            nextEl: '.main-slider .swiper-button-next',
-            prevEl: '.main-slider .swiper-button-prev',
-          },
-          pagination: {
-            el: '.main-slider .swiper-pagination',
-            clickable: true,
-          },
-          loop: true,
-          autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-          },
-          thumbs: { swiper: thumbnailSwiper },
+          new Swiper('.main-slider', {
+            spaceBetween: 10,
+            navigation: {
+              nextEl: '.main-slider .swiper-button-next',
+              prevEl: '.main-slider .swiper-button-prev'
+            },
+            pagination: {
+              el: '.main-slider .swiper-pagination',
+              clickable: true
+            },
+            loop: true,
+            autoplay: {
+              delay: 5000,
+              disableOnInteraction: false
+            },
+            thumbs: { swiper: thumbnailSwiper }
+          });
+        }
+
+        document.querySelectorAll('[data-media-gallery]').forEach(function (galleryEl) {
+          var idx = galleryEl.getAttribute('data-media-gallery');
+          var hasLoop = galleryEl.getAttribute('data-loop') === '1';
+          var thumbSelector = '.additional-thumbnail-slider-' + idx;
+          var sliderSelector = '.additional-slider-' + idx;
+          var thumbEl = document.querySelector(thumbSelector);
+          var thumbInstance = null;
+
+          if (thumbEl) {
+            thumbInstance = new Swiper(thumbSelector, {
+              spaceBetween: 10,
+              slidesPerView: 5,
+              freeMode: true,
+              watchSlidesProgress: true,
+              centerInsufficientSlides: true,
+              breakpoints: {
+                320: { slidesPerView: 3 },
+                640: { slidesPerView: 4 },
+                1024: { slidesPerView: 5 }
+              }
+            });
+          }
+
+          var galleryConfig = {
+            loop: hasLoop,
+            spaceBetween: 10
+          };
+          if (hasLoop) {
+            galleryConfig.navigation = {
+              nextEl: sliderSelector + ' .swiper-button-next',
+              prevEl: sliderSelector + ' .swiper-button-prev'
+            };
+            galleryConfig.pagination = {
+              el: sliderSelector + ' .swiper-pagination',
+              clickable: true
+            };
+          }
+          if (thumbInstance) {
+            galleryConfig.thumbs = { swiper: thumbInstance };
+          }
+
+          var swiperInstance = new Swiper(sliderSelector, galleryConfig);
+          swiperInstance.on('slideChange', function () {
+            var active = swiperInstance.slides[swiperInstance.activeIndex];
+            galleryEl.querySelectorAll('.video-facade iframe').forEach(function (frame) {
+              var facade = frame.parentElement;
+              if (facade.closest('.swiper-slide') === active || !facade.posterMarkup) return;
+              facade.innerHTML = facade.posterMarkup;
+              facade.classList.add('cursor-pointer', 'group');
+            });
+          });
         });
+      });
+
+      document.addEventListener('click', function (event) {
+        var facade = event.target.closest('.video-facade');
+        if (!facade || facade.querySelector('iframe')) return;
+
+        if (!facade.posterMarkup) facade.posterMarkup = facade.innerHTML;
+
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + facade.dataset.videoId + '?autoplay=1&rel=0';
+        iframe.title = facade.dataset.videoTitle || "مشروع بريدة فيو";
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.className = 'absolute inset-0 h-full w-full';
+        facade.innerHTML = '';
+        facade.classList.remove('cursor-pointer', 'group');
+        facade.appendChild(iframe);
       });
     </script>
   </body>

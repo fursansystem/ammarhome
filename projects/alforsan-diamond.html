@@ -11,7 +11,7 @@
     <meta property="og:title" content="مشروع الفرسان دايموند | عمار هوم" />
     <meta property="og:description" content="مشروع الفرسان دايموند - مجمع سكني متكامل في حي بدر بالرياض - 618 وحدة سكنية على مساحة 53,792 متر مربع" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1600&auto=format&fit=crop" />
+    <meta property="og:image" content="https://ammarhome.sa/assets/img/9.jpg" />
     <link rel="icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" />
 
@@ -22,25 +22,10 @@
     <link rel="stylesheet" href="../assets/css/tailwind.css?v=4" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
     <style>
-      /* لا تضع max-width هنا: هذا الـ <style> يأتي بعد ملف الـ CSS
-         وبنفس قوة المحدّد، فيتغلّب على max-w-4xl ويوسّع الصفحة */
-      .prose :where(p):not(:where([class~="not-prose"] *)) {
-        margin-top: 1.25em;
-        margin-bottom: 1.25em;
-      }
-      .prose :where(img):not(:where([class~="not-prose"] *)) {
-        margin-top: 2em;
-        margin-bottom: 2em;
-        border-radius: 0.5rem;
-        width: 100%;
-        height: auto;
-      }
-      
-      /* Swiper Custom Styles */
       .swiper {
         width: 100%;
       }
-      
+
       .swiper-slide {
         text-align: center;
         background: #fff;
@@ -48,35 +33,31 @@
         justify-content: center;
         align-items: center;
       }
-      
+
       .swiper-slide img {
         display: block;
         width: 100%;
         height: 100%;
         object-fit: cover;
-        /* الصفحة تحمل فئة prose التي تضيف هامش 2em لكل صورة،
-           فتُزيح صور المعرض 32px لأسفل وتُقصّ من أسفلها */
         margin: 0;
       }
-      
+
       .swiper-button-next:after,
       .swiper-button-prev:after {
         color: #fff;
         text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
         font-size: 1.5rem;
       }
-      
+
       .swiper-pagination-bullet {
         background: #fff;
         opacity: 0.5;
       }
-      
+
       .swiper-pagination-bullet-active {
-        background: #3b82f6;
         opacity: 1;
       }
-      
-      /* المصغّرة المطابقة للصورة المعروضة حالياً */
+
       .thumbnail-slider .swiper-slide,
       .additional-thumbnail-slider .swiper-slide {
         opacity: 0.55;
@@ -94,8 +75,8 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16">
           <a href="../index.html" class="flex items-center gap-3">
-            <img src="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png" 
-                 alt="شعار عمار هوم" 
+            <img src="../assets/img/WhatsApp_Image_2025-10-16_at_13.25.13_e6ff0258-removebg-preview.png"
+                 alt="شعار عمار هوم"
                  class="h-12 w-12 object-contain"
                  onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'inline-flex h-12 w-12 items-center justify-center rounded-md bg-brand-600 text-white text-xl',textContent:'ع'}))" />
             <span class="text-xl font-bold text-gray-900">عمار هوم</span>
@@ -104,7 +85,7 @@
             <a href="../index.html#about" class="hover:text-brand-700">من نحن</a>
             <a href="../index.html#services" class="hover:text-brand-700">خدماتنا</a>
             <a href="../index.html#projects" class="hover:text-brand-700">أعمالنا</a>
-            <a href="../index.html#testimonials" class="hover:text-brand-700">آراء العملاء</a>
+            <a href="../index.html#testimonials" class="hover:text-brand-700">شركاء الاعمار</a>
             <a href="../index.html#contact" class="hover:text-brand-700">تواصل معنا</a>
             <a href="../index.html#contact" class="inline-flex items-center justify-center rounded-md bg-brand-600 px-4 py-2 text-white hover:bg-brand-700 transition">اطلب عرض سعر</a>
           </nav>
@@ -120,7 +101,7 @@
           <a href="../index.html#about" class="block py-2">من نحن</a>
           <a href="../index.html#services" class="block py-2">خدماتنا</a>
           <a href="../index.html#projects" class="block py-2">أعمالنا</a>
-          <a href="../index.html#testimonials" class="block py-2">آراء العملاء</a>
+          <a href="../index.html#testimonials" class="block py-2">شركاء الاعمار</a>
           <a href="../index.html#contact" class="block py-2">تواصل معنا</a>
           <a href="../index.html#contact" class="block py-2 text-center rounded-md bg-brand-600 text-white">اطلب عرض سعر</a>
         </div>
@@ -129,58 +110,64 @@
 
     <main class="pt-24 pb-16">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="prose max-w-4xl mx-auto">
+        <div class="max-w-4xl mx-auto text-right" dir="rtl">
           <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6 text-center">مشروع الفرسان دايموند</h1>
-          
-          <!-- Main Slider -->
-          <div class="swiper main-slider rounded-xl overflow-hidden mb-4">
+
+          <div class="swiper main-slider mb-2 rounded-xl overflow-hidden">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <div class="w-full aspect-video overflow-hidden">
-                  <img src="../assets/img/7.jpg" alt="صورة 7 لمشروع الفرسان دايموند" class="w-full h-full object-cover" loading="lazy" />
+                  <img src="../assets/img/7.jpg" alt="صورة 7 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide">
                 <div class="w-full aspect-video overflow-hidden">
-                  <img src="../assets/img/8.jpg" alt="صورة 8 لمشروع الفرسان دايموند" class="w-full h-full object-cover" loading="lazy" />
+                  <img loading="lazy" src="../assets/img/8.jpg" alt="صورة 8 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide">
                 <div class="w-full aspect-video overflow-hidden">
-                  <img src="../assets/img/9.jpg" alt="صورة 9 لمشروع الفرسان دايموند" class="w-full h-full object-cover" loading="lazy" />
+                  <img loading="lazy" src="../assets/img/9.jpg" alt="صورة 9 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide">
                 <div class="w-full aspect-video overflow-hidden">
-                  <img src="../assets/img/10.jpg" alt="صورة 10 لمشروع الفرسان دايموند" class="w-full h-full object-cover" loading="lazy" />
+                  <img loading="lazy" src="../assets/img/10.jpg" alt="صورة 10 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>
-            <div class="swiper-pagination"></div>
-            <div class="swiper-button-prev"></div>
             <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
           </div>
-          
-          <!-- Thumbnail Slider -->
-          <div class="swiper thumbnail-slider mt-2">
+
+          <div class="swiper thumbnail-slider mt-2 mb-8">
             <div class="swiper-wrapper">
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/7.jpg" alt="معاينة صورة 7" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/7.jpg" alt="معاينة صورة 7 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/8.jpg" alt="معاينة صورة 8" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/8.jpg" alt="معاينة صورة 8 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/9.jpg" alt="معاينة صورة 9" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/9.jpg" alt="معاينة صورة 9 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
+                </div>
               </div>
-              <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
-                <img loading="lazy" src="../assets/img/10.jpg" alt="معاينة صورة 10" class="w-full h-20 object-cover rounded" />
+              <div class="swiper-slide cursor-pointer">
+                <div class="aspect-video overflow-hidden rounded">
+                  <img loading="lazy" src="../assets/img/10.jpg" alt="معاينة صورة 10 لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
+                </div>
               </div>
             </div>
           </div>
-          
+
           <div class="bg-gray-50 p-6 rounded-xl mb-8">
-            <h3 class="mt-0">تفاصيل المشروع</h3>
+            <h3 class="mt-0 text-xl font-bold mb-4">تفاصيل المشروع</h3>
             <div class="grid md:grid-cols-2 gap-6">
               <div>
                 <h4 class="text-sm font-semibold text-gray-500 mb-2">العميل</h4>
@@ -190,7 +177,7 @@
                 <h4 class="text-sm font-semibold text-gray-500 mb-2">الموقع</h4>
                 <p class="flex items-center gap-1">
                   <span>الرياض، حي بدر</span>
-                  <a href="https://www.google.com/maps/place/24%C2%B031'16.0%22N+46%C2%B043'55.7%22E/@24.5211111,46.7321389,17z/data=!3m1!4b1!4m4!3m3!8m2!3d24.5211111!4d46.7321389?entry=ttu" target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:text-brand-700" title="عرض على الخريطة">
+                  <a href="https://www.google.com/maps/place/24%C2%B031&#39;16.0%22N+46%C2%B043&#39;55.7%22E/@24.5211111,46.7321389,17z/data=!3m1!4b1!4m4!3m3!8m2!3d24.5211111!4d46.7321389?entry=ttu" target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:text-brand-700" title="عرض على الخريطة">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -224,12 +211,12 @@
               </div>
             </div>
           </div>
-          
-          <h2>نظرة عامة</h2>
-          <p>يعد مشروع الفرسان دايموند مشروعاً سكنياً متكاملاً يقع في حي بدر بمدينة الرياض، حيث تم تصميمه ليكون تحفة معمارية تجمع بين الفخامة والراحة. يتكون المشروع من 618 وحدة سكنية متنوعة المساحات والتصاميم، موزعة على مساحة إجمالية تبلغ 53,792 متر مربع.</p>
-          
-          <h2>مميزات المشروع</h2>
-          <ul>
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">نظرة عامة</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">يعد مشروع الفرسان دايموند مشروعاً سكنياً متكاملاً يقع في حي بدر بمدينة الرياض، حيث تم تصميمه ليكون تحفة معمارية تجمع بين الفخامة والراحة. يتكون المشروع من 618 وحدة سكنية متنوعة المساحات والتصاميم، موزعة على مساحة إجمالية تبلغ 53,792 متر مربع.</p>
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">مميزات المشروع</h2>
+          <ul class="list-disc pr-6 space-y-2 text-gray-700">
             <li>موقع متميز في حي بدر بالرياض</li>
             <li>قرب المشروع من كافة الخدمات والمرافق</li>
             <li>تصاميم معمارية مميزة وعصرية</li>
@@ -237,25 +224,24 @@
             <li>أسعار تنافسية تتناسب مع جودة المشروع</li>
             <li>مرافق وخدمات متكاملة</li>
           </ul>
-          
-          <h2>تفاصيل إضافية</h2>
-          <p>تم بيع المشروع بالكامل على الخارطة، حيث تم تقديم وحدات سكنية بمساحات ونماذج متعددة تلبي احتياجات مختلف العملاء. يتميز المشروع بموقعه الاستراتيجي في حي بدر الذي يتميز بكونه من الأحياء المأهولة بالسكان والقريبة من كافة الخدمات الأساسية والترفيهية.</p>
-          <p>اكتمل تنفيذ المشروع وتم تسليمه في ديسمبر 2025، حيث تسلم العملاء وحداتهم السكنية التي تجمع بين التصميم العصري والجودة العالية في البناء والتشطيب.</p>
-          
-          <!-- Latest Images Section -->
-          <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">أحدث الصور والفيديوهات</h2>
-          <div class="swiper additional-slider rounded-xl overflow-hidden my-4">
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">تفاصيل إضافية</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">تم بيع المشروع بالكامل على الخارطة، حيث تم تقديم وحدات سكنية بمساحات ونماذج متعددة تلبي احتياجات مختلف العملاء. يتميز المشروع بموقعه الاستراتيجي في حي بدر الذي يتميز بكونه من الأحياء المأهولة بالسكان والقريبة من كافة الخدمات الأساسية والترفيهية.</p>
+          <p class="text-gray-700 leading-relaxed mt-4">اكتمل تنفيذ المشروع وتم تسليمه في ديسمبر 2025، حيث تسلم العملاء وحداتهم السكنية التي تجمع بين التصميم العصري والجودة العالية في البناء والتشطيب.</p>
+
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mt-10 mb-6 text-center">أحدث الصور والفيديوهات</h2>
+          <div class="swiper additional-slider additional-slider-3 rounded-xl overflow-hidden my-4" data-media-gallery="3" data-loop="1">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <div class="w-full aspect-video bg-black">
-                  <iframe 
-                    class="w-full h-full" 
-                    src="https://www.youtube.com/embed/omUghZG6Pas" 
-                    title="فيديو مشروع الفرسان دايموند" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                  </iframe>
+                <div class="video-facade swiper-no-swiping group relative aspect-video w-full overflow-hidden bg-gray-900 cursor-pointer" data-video-id="omUghZG6Pas" data-video-title="فيديو مشروع الفرسان دايموند">
+                  <img src="https://img.youtube.com/vi/omUghZG6Pas/maxresdefault.jpg" alt="فيديو مشروع الفرسان دايموند" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" onerror="if(this.src.indexOf('maxresdefault')!==-1){this.src=this.src.replace('maxresdefault','hqdefault')}" />
+                  <button type="button" class="absolute inset-0 flex items-center justify-center bg-black/30 transition group-hover:bg-black/45" aria-label="تشغيل فيديو المشروع">
+                    <span class="flex h-20 w-20 items-center justify-center rounded-full bg-brand-600/90 shadow-lg transition group-hover:scale-110 group-hover:bg-brand-600">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-9 w-9 text-white" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.1-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14z" />
+                      </svg>
+                    </span>
+                  </button>
                 </div>
               </div>
               <div class="swiper-slide">
@@ -293,9 +279,8 @@
             <div class="swiper-button-prev"></div>
             <div class="swiper-pagination"></div>
           </div>
-          
-          <!-- Thumbnail Slider for Additional Images -->
-          <div class="swiper additional-thumbnail-slider mt-2 mb-8">
+
+          <div class="swiper additional-thumbnail-slider additional-thumbnail-slider-3 mt-2 mb-8">
             <div class="swiper-wrapper">
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="w-full aspect-video rounded bg-gray-900 flex flex-col items-center justify-center gap-1 text-white">
@@ -307,40 +292,40 @@
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/1.jpg" alt="معاينة صورة 1" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/1.jpg" alt="معاينة صورة 1 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/2.jpg" alt="معاينة صورة 2" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/2.jpg" alt="معاينة صورة 2 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/3.jpg" alt="معاينة صورة 3" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/3.jpg" alt="معاينة صورة 3 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/4.jpg" alt="معاينة صورة 4" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/4.jpg" alt="معاينة صورة 4 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/5.jpg" alt="معاينة صورة 5" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/5.jpg" alt="معاينة صورة 5 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
               <div class="swiper-slide cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
                 <div class="aspect-video overflow-hidden rounded">
-                  <img loading="lazy" src="../assets/img/6.jpg" alt="معاينة صورة 6" class="w-full h-full object-cover" />
+                  <img loading="lazy" src="../assets/img/6.jpg" alt="معاينة صورة 6 إضافية لمشروع الفرسان دايموند" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>
           </div>
-          
-          <h2>النتائج</h2>
-          <p>تم تسليم المشروع في الوقت المحدد وبأعلى معايير الجودة، مما أسعد العميل وحقق توقعاته. تميز المشروع بالدقة في التنفيذ والجودة العالية في التشطيبات.</p>
-          
+
+          <h2 class="text-2xl font-bold mt-10 mb-4">النتائج</h2>
+          <p class="text-gray-700 leading-relaxed mt-4">تم تسليم المشروع في الوقت المحدد وبأعلى معايير الجودة، مما أسعد العميل وحقق توقعاته. تميز المشروع بالدقة في التنفيذ والجودة العالية في التشطيبات.</p>
+
           <div class="mt-12 text-center">
             <a href="../index.html#contact" class="inline-flex items-center justify-center rounded-md bg-brand-600 px-6 py-3 text-white hover:bg-brand-700 transition">اطلب مشروعاً مماثلاً</a>
           </div>
@@ -359,97 +344,115 @@
     </footer>
 
     <script>
-      // Current year for footer
-      document.getElementById('y').textContent = new Date().getFullYear();
-      
-      // Mobile menu toggle
-      const mobileMenuButton = document.getElementById('mobile-menu-button');
-      const mobileMenu = document.getElementById('mobile-menu');
-      
-      mobileMenuButton.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
+      document.getElementById('mobile-menu-button').addEventListener('click', function () {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
       });
-      
-      // Initialize Swiper
-      document.addEventListener('DOMContentLoaded', function() {
-        // سلايدر المصغّرات — يُنشأ قبل الرئيسي ليُمرّر إليه كـ thumbs
-        const thumbSwiper = new Swiper('.thumbnail-slider', {
-          spaceBetween: 10,
-          slidesPerView: 5,
-          freeMode: true,
-          watchSlidesProgress: true,
-          breakpoints: {
-            320: {
-              slidesPerView: 3,
-            },
-            640: {
-              slidesPerView: 4,
-            },
-            1024: {
-              slidesPerView: 5,
-            },
-          },
-        });
 
-        // Main Slider
-        const mainSwiper = new Swiper('.main-slider', {
-          spaceBetween: 10,
-          navigation: {
-            nextEl: '.main-slider .swiper-button-next',
-            prevEl: '.main-slider .swiper-button-prev',
-          },
-          pagination: {
-            el: '.main-slider .swiper-pagination',
-            clickable: true,
-          },
-          loop: true,
-          autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-          },
-          thumbs: {
-            swiper: thumbSwiper,
-          },
-        });
-        
-        
-        
-        // Thumbnail Slider for Additional Images
-        const additionalThumbSwiper = new Swiper('.additional-thumbnail-slider', {
-          spaceBetween: 10,
-          slidesPerView: 5,
-          freeMode: true,
-          watchSlidesProgress: true,
-          centerInsufficientSlides: true,
-          breakpoints: {
-            320: {
-              slidesPerView: 3,
-            },
-            640: {
-              slidesPerView: 4,
-            },
-            1024: {
-              slidesPerView: 5,
-            },
-          },
-        });
-        
+      document.getElementById('y').textContent = new Date().getFullYear();
 
-        // Additional Images Slider
-        const additionalSwiper = new Swiper('.additional-slider', {
-          spaceBetween: 10,
-          navigation: {
-            nextEl: '.additional-slider .swiper-button-next',
-            prevEl: '.additional-slider .swiper-button-prev',
-          },
-          pagination: {
-            el: '.additional-slider .swiper-pagination',
-            clickable: true,
-          },
-          loop: true,
-          thumbs: { swiper: additionalThumbSwiper },
+      document.addEventListener('DOMContentLoaded', function () {
+        var mainSliderEl = document.querySelector('.main-slider');
+        if (mainSliderEl && 4 > 1) {
+          var thumbnailSwiper = new Swiper('.thumbnail-slider', {
+            spaceBetween: 10,
+            slidesPerView: 5,
+            freeMode: true,
+            watchSlidesProgress: true,
+            breakpoints: {
+              320: { slidesPerView: 3 },
+              640: { slidesPerView: 4 },
+              1024: { slidesPerView: 5 }
+            }
+          });
+
+          new Swiper('.main-slider', {
+            spaceBetween: 10,
+            navigation: {
+              nextEl: '.main-slider .swiper-button-next',
+              prevEl: '.main-slider .swiper-button-prev'
+            },
+            pagination: {
+              el: '.main-slider .swiper-pagination',
+              clickable: true
+            },
+            loop: true,
+            autoplay: {
+              delay: 5000,
+              disableOnInteraction: false
+            },
+            thumbs: { swiper: thumbnailSwiper }
+          });
+        }
+
+        document.querySelectorAll('[data-media-gallery]').forEach(function (galleryEl) {
+          var idx = galleryEl.getAttribute('data-media-gallery');
+          var hasLoop = galleryEl.getAttribute('data-loop') === '1';
+          var thumbSelector = '.additional-thumbnail-slider-' + idx;
+          var sliderSelector = '.additional-slider-' + idx;
+          var thumbEl = document.querySelector(thumbSelector);
+          var thumbInstance = null;
+
+          if (thumbEl) {
+            thumbInstance = new Swiper(thumbSelector, {
+              spaceBetween: 10,
+              slidesPerView: 5,
+              freeMode: true,
+              watchSlidesProgress: true,
+              centerInsufficientSlides: true,
+              breakpoints: {
+                320: { slidesPerView: 3 },
+                640: { slidesPerView: 4 },
+                1024: { slidesPerView: 5 }
+              }
+            });
+          }
+
+          var galleryConfig = {
+            loop: hasLoop,
+            spaceBetween: 10
+          };
+          if (hasLoop) {
+            galleryConfig.navigation = {
+              nextEl: sliderSelector + ' .swiper-button-next',
+              prevEl: sliderSelector + ' .swiper-button-prev'
+            };
+            galleryConfig.pagination = {
+              el: sliderSelector + ' .swiper-pagination',
+              clickable: true
+            };
+          }
+          if (thumbInstance) {
+            galleryConfig.thumbs = { swiper: thumbInstance };
+          }
+
+          var swiperInstance = new Swiper(sliderSelector, galleryConfig);
+          swiperInstance.on('slideChange', function () {
+            var active = swiperInstance.slides[swiperInstance.activeIndex];
+            galleryEl.querySelectorAll('.video-facade iframe').forEach(function (frame) {
+              var facade = frame.parentElement;
+              if (facade.closest('.swiper-slide') === active || !facade.posterMarkup) return;
+              facade.innerHTML = facade.posterMarkup;
+              facade.classList.add('cursor-pointer', 'group');
+            });
+          });
         });
-        
+      });
+
+      document.addEventListener('click', function (event) {
+        var facade = event.target.closest('.video-facade');
+        if (!facade || facade.querySelector('iframe')) return;
+
+        if (!facade.posterMarkup) facade.posterMarkup = facade.innerHTML;
+
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + facade.dataset.videoId + '?autoplay=1&rel=0';
+        iframe.title = facade.dataset.videoTitle || "مشروع الفرسان دايموند";
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.className = 'absolute inset-0 h-full w-full';
+        facade.innerHTML = '';
+        facade.classList.remove('cursor-pointer', 'group');
+        facade.appendChild(iframe);
       });
     </script>
   </body>
